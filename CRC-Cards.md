@@ -65,7 +65,6 @@
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | Randomly sample a specified number of users from the waitlist | `Waitlist` |
-| Guarantee fairness based on established criteria | None |
 | Trigger win/loss alerts when a draw is completed | `NotificationSystem` |
 
 # Profile
