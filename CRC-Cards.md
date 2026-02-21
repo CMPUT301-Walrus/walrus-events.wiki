@@ -12,7 +12,7 @@
 | Filter and view discoverable events | `EventRepository` |
 | Opt-in or opt-out of system notifications | `NotificationSystem` |
 
-# CRC Card: Organizer
+# Organizer
 
 **Description:** The entity responsible for creating and managing events.
 
