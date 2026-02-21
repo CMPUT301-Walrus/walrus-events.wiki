@@ -1,4 +1,4 @@
-# CRC Card: Entrant
+# Entrant
 
 **Description:** Represents a user who signs up for events via the lottery system.
 
@@ -26,7 +26,7 @@
 | Cancel entrants and export final enrollment lists | `Waitlist` |
 | Send manual notifications to entrants | `NotificationSystem` |
 
-# CRC Card: Administrator
+# Administrator
 
 **Description:** The system moderator responsible for maintaining platform policies.
 
@@ -37,7 +37,7 @@
 | Browse and remove inappropriate images (posters) | `ImageStorageService`, `Event` |
 | Review system logs for notifications sent by organizers | `NotificationSystem` |
 
-# CRC Card: Event
+# Event
 
 **Description:** The core domain object representing a scheduled activity.
 
@@ -48,7 +48,7 @@
 | Hold the unique promotional QR Code reference | `QRCodeService` |
 | Define geolocation requirements for joining the waitlist | `GeoLocationService` |
 
-# CRC Card: Waitlist (Pooling System)
+# Waitlist (Pooling System)
 
 **Description:** Manages the collection of Entrants interested in a specific Event.
 
@@ -58,7 +58,7 @@
 | Track the status of Entrants (pending, invited, accepted, declined, cancelled) | `Entrant` |
 | Provide the total count of waitlisted Entrants | None |
 
-# CRC Card: Lottery Engine
+# Lottery Engine
 
 **Description:** The algorithmic core responsible for fairly selecting attendees.
 
@@ -68,7 +68,7 @@
 | Guarantee fairness based on established criteria | None |
 | Trigger win/loss alerts when a draw is completed | `NotificationSystem` |
 
-# CRC Card: Profile
+# Profile
 
 **Description:** The data container holding a user's personal info and history.
 
@@ -79,7 +79,7 @@
 | Store device ID for passwordless authentication | None |
 | Maintain a history of events registered for and their outcomes | `Waitlist`, `Event` |
 
-# CRC Card: Notification System
+# Notification System
 
 **Description:** The communication layer for dispatching alerts and updates.
 
@@ -89,7 +89,7 @@
 | Deliver organizer broadcasts to waitlisted/selected entrants | `Organizer`, `Entrant` |
 | Maintain logs of sent messages for administrative auditing | `Administrator` |
 
-# CRC Card: QR Code Service
+# QR Code Service
 
 **Description:** Utility service handling promotional QR codes.
 
@@ -98,7 +98,7 @@
 | Generate unique QR codes linking to specific event pages | `Event` |
 | Decode scanned codes to fetch associated event data | `Entrant`, `Event` |
 
-# CRC Card: GeoLocation Service
+# GeoLocation Service
 
 **Description:** Utility service managing device location verification.
 
@@ -108,7 +108,7 @@
 | Validate an Entrant's location against Event requirements | `Event` |
 | Plot Entrant origin points on a map for Organizers | `Organizer` |
 
-# CRC Card: Profile Repository
+# Profile Repository
 
 **Description:** The database manager for user and organizer accounts.
 
@@ -118,7 +118,7 @@
 | Remove Organizer profiles that violate app policy (Admin action) | `Organizer`, `Administrator` |
 | Save, update, and fetch user profiles | `Profile` |
 
-# CRC Card: Event Repository
+# Event Repository
 
 **Description:** The database manager responsible for the lifecycle of events.
 
@@ -127,7 +127,7 @@
 | Remove/Delete an event from the system entirely (Admin action) | `Event`, `Administrator` |
 | Save new events and fetch lists of discoverable events | `Event` |
 
-# CRC Card: Image Storage Service
+# Image Storage Service
 
 **Description:** The file manager responsible for handling uploaded media.
 
