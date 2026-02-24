@@ -1,7 +1,11 @@
 # User/Entrant
 
 ## Overview
-<img width="816" height="1477" alt="CMPUT 301-walrus Events Storyboard (3)" src="https://github.com/user-attachments/assets/0428642f-86fb-4100-bb43-9ef961a762b9" />
+<img width="816" height="1477" alt="CMPUT 301-walrus Events Storyboard (4)" src="https://github.com/user-attachments/assets/8bede193-93b8-417b-aea8-aaa188f91d84" />
+
+## Joining an Event
+
+<img width="725" height="441" alt="CMPUT 301-walrus Events Storyboard (5)" src="https://github.com/user-attachments/assets/022b0e24-b8c9-40d1-8ba3-0d8f5ec63d7c" />
 
 # Organizer
 
