@@ -18,5 +18,6 @@
 ## Random Lottery Selection
 <img width="718" height="908" alt="CMPUT 301-walrus Events Storyboard (2)" src="https://github.com/user-attachments/assets/ee19220a-104e-469d-b58c-675838d9228a" />
 
-
 # Admin
+## Overview
+<img width="835" height="2301" alt="CMPUT 301-walrus Events Storyboard (6)" src="https://github.com/user-attachments/assets/0d6b3257-8e78-4554-8462-808c0b8c47fd" />
