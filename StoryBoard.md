@@ -7,7 +7,7 @@
 
 <img width="725" height="441" alt="CMPUT 301-walrus Events Storyboard (5)" src="https://github.com/user-attachments/assets/022b0e24-b8c9-40d1-8ba3-0d8f5ec63d7c" />
 
-## Confirming an Event
+## Confirming Invitation to an Event When Selected
 <img width="805" height="375" alt="CMPUT 301-walrus Events Storyboard (7)" src="https://github.com/user-attachments/assets/3e3d77e7-ac8f-49c3-91b8-d9eff1938338" />
 
 
