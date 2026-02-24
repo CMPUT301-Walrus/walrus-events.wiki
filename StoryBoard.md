@@ -1,5 +1,5 @@
 # Organizer
-## Entrant
+## User/Entrant
 
 <img width="816" height="1477" alt="CMPUT 301-walrus Events Storyboard (3)" src="https://github.com/user-attachments/assets/0428642f-86fb-4100-bb43-9ef961a762b9" />
 
