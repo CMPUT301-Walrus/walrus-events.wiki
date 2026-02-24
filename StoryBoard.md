@@ -24,4 +24,4 @@
 
 # Admin
 ## Overview
-<img width="835" height="2301" alt="CMPUT 301-walrus Events Storyboard (6)" src="https://github.com/user-attachments/assets/0d6b3257-8e78-4554-8462-808c0b8c47fd" />
+<img width="845" height="2271" alt="CMPUT 301-walrus Events Storyboard (8)" src="https://github.com/user-attachments/assets/d6d960b3-df28-4186-992c-495f8eee32bc" />
