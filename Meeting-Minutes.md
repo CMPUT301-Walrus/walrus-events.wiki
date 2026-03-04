@@ -105,3 +105,5 @@ Discord server 🦭
 
 ## In-Person Meeting (Mar. 3) 
 * If we have instances of classes, can we have them persist when switching activities? Is it recommended? Or should we create new instances for each activity?
+
+* 
