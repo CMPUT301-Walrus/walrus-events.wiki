@@ -105,5 +105,45 @@ Discord server 🦭
 
 ## In-Person Meeting (Mar. 3) 
 * If we have instances of classes, can we have them persist when switching activities? Is it recommended? Or should we create new instances for each activity?
+    * Fetch data from DB as needed 
+    * Use objects to interact with Firebase
+    * Fetch objects to represent data pulled from the DB
+* When do we initialize classes? 
+    + Create them when we actually push to a DB
+    + Use pre-existing retrievable/upload functions for Firebase then convert to objects native to our app
+    + Use said methods on objects rather than the native Firebase document functions 
+* Should have Model & Database folders - everything can be organized as desired
+* Make sure to continuously update backlog status as user stories are worked on
+* Backlogs: 
+    * Increase risk level for certain stories (Join event -> med/high, draw replacement applicants -> high) 
+        + Use Must, Should, Could rule
+    * Add labels for each risk level
+* CRC Cards:
+    + If we list event as a collaborator, we don't need to list event as a collaborator for every class it is already collaborator with
+* Storyboards: 
+    + Add icons for nav-bar
+    + Make notification in nav-bar
+* Pop up bell icon that takes you to a notification inbox
+    * Will be more advanced for Project Part IV
+* Make generic filter for events (newest to oldest)
+    + Focus energy for WOW factor rather than filter/search functionality
+* Focus on getting a working product (basic and somewhat organized)
+* If we make a wait list class, how should it be implemented
+    + Should be referring to event or can access directly
+    + Communicate between the event and lottery system directly
+    + Without interactivity it will be just an array, try connecting it to other classes/functionality
 
-* 
+### Sprint Planning - Week XX
+* Om - flush out functionality of (part of) DB class
+* Melvin - wait list functionality
+* Lyra - XML files 
+* Neila - Events DB
+* Adrian - Event class, model class
+* Lucas - Lottery system, (maybe) notif system
+
+* Commit message convention:
+    * feat = feature
+    * fix = fixed a bug
+    * update = updated an existing feature
+    * chore = created documentation or reorganized files
+    * test = created tests
