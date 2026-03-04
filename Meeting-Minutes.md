@@ -133,17 +133,17 @@ Discord server 🦭
     + Communicate between the event and lottery system directly
     + Without interactivity it will be just an array, try connecting it to other classes/functionality
 
-### Sprint Planning - Week XX
-* Om - flush out functionality of (part of) DB class
-* Melvin - wait list functionality
-* Lyra - XML files 
-* Neila - Events DB
-* Adrian - Event class, model class
-* Lucas - Lottery system, (maybe) notif system
-
 * Commit message convention:
     * feat = feature
     * fix = fixed a bug
     * update = updated an existing feature
     * chore = created documentation or reorganized files
     * test = created tests
+
+### Sprint Planning - Week 08
+* Om - flush out functionality of (part of) DB class
+* Melvin - wait list functionality
+* Lyra - XML files 
+* Neila - Events DB
+* Adrian - Event class, model class
+* Lucas - Lottery system, (maybe) notif system
