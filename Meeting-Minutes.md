@@ -1,0 +1,1 @@
+[Meeting Minutes Google Doc](https://docs.google.com/document/d/1S1Bq-2EGHwRDlJ0EqncrJTqIuDGi0LkLtLFzCTppFOg/edit?usp=sharing)
