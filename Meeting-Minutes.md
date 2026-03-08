@@ -147,3 +147,22 @@ Discord server 🦭
 * Neila - Events DB
 * Adrian - Event class, model class
 * Lucas - Lottery system, (maybe) notif system
+
+
+## Online Meeting (Mar. 8)
+* Make a new team account (gmail, firebase)
+* XML files - make all the screens (keep them empty for now)
+* Start self-assigning tasks now (will manually assign people tasks during Lab meeting if needed)
+* Add story point label in backlogs
+* StoryBoard fix: entrants should see only the num of people, not all the entrants like the organizer
+* Push the db classes to the dev branch
+    * method get: returns a object from the model class
+    * insert the id from event (connects with db)
+        * image db already has a set get func
+* Waitlist will be a handler
+* Add buttons/listeners when we do the main activitiy
+* Set up XML skeleton for now
+* Planning to push everyone's respective branches onto develop before this weeks meeting
+* Creating new branches for each feature, push onto develop branch afterwards
+* By Tuesday have branches for the features we are adding (w no git issues)
+    * push things to develop branch - check no conflict issues 
