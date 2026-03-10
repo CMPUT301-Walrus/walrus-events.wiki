@@ -166,3 +166,45 @@ Discord server 🦭
 * Creating new branches for each feature, push onto develop branch afterwards
 * By Tuesday have branches for the features we are adding (w no git issues)
     * push things to develop branch - check no conflict issues 
+
+
+## In-Person Meeting (Mar. 10)
+* Part 3 is mostly just completion of the deliverables
+* Fixed a bug that was not letting event info to Firebase
+* XML files sort so each event/section of the app has it's own file
+* Should each role (Admin, User, Organizer) have different XML files?
+    + Someone can be all three roles
+    + Render the needed UI for each role, keep others hidden
+    + Organizer e.g.: Have an event icon in the nav-bar, keep two separate tabs for personal events and other events
+    + Have roles have their own page (kind of like "Student View" for teachers on Canvas)
+* Maybe implement lottery into EventController class
+* Maybe have User as a parent class and Admin/Organizer as child class
+    + User class is the entry point that can branch into Admin/Organizer/Entrant(sign up for events)
+    + Be careful to make sure classes don't even inherit something they don't need
+* Tests:
+    * Test (main) UI page: 10-15 in total, test main functionality
+    * Tests should be working and pass
+* Every class should have some sort of comment, the Model/Controller/View classes should have java docs
+* Correct storyboards
+* UI needs to be functional
+    + Can be polished during part 4
+* Labels aren't too important - make sure to update the backlogs are moved along the pipeline
+* Set up a discord channel to notify people of PRs 
+
+
+### Sprint Meeting
+**Done**
+* Melvin - got entrant working for the most part, implemented wait list
+* Om - implemented imageRepo & APIManager, set up Firebase (Gmail account), QR generator
+* Adrian - event model class, connected that to eventRepo, added activity classes to test
+* Neila - got the database class
+* Lyra - XML skeleton/files
+* Lucas - lottery implementation, added class to track status in lottery, updated UML diagram as app gets developed 
+
+**Working on**
+* Melvin - controller working entrant and wait list, how to store wait list, clean up code
+* Om - Poster generator, integrate poster and qr into events
+* Adrian - update model class to store images, event creation flow, editing event details
+* Nelia - events, test database class, main page functionality
+* Lyra - fix storyboard, get UI activities ready for testing
+* Lucas - implementing notifications, testing
