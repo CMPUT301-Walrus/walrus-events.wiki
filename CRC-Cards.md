@@ -32,10 +32,12 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Browse and remove events | `EventRepository`, `Event` |
-| Browse and remove user profiles or organizers | `ProfileRepository`, `Profile` |
-| Browse and remove inappropriate images (posters) | `ImageStorageService`, `Event` |
+| Browse and remove events | `Event` |
+| Browse and remove user profiles or organizers | Profile` |
+| Browse and remove inappropriate images (posters) | `ImageStorageService` |
 | Review system logs for notifications sent by organizers | `NotificationSystem` |
+|  | `EventRepository` |
+|  | `ProfileRepository` |
 
 # Event
 
@@ -43,10 +45,10 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Store event details (name, time, poster, price, capacity) | None |
-| Manage the registration timeline (open/close dates) | None |
-| Hold the unique promotional QR Code reference | `QRCodeService` |
-| Define geolocation requirements for joining the waitlist | `GeoLocationService` |
+| Store event details (name, time, poster, price, capacity) | `QRCodeService` |
+| Manage the registration timeline (open/close dates) | `GeoLocationService` |
+| Hold the unique promotional QR Code reference |  |
+| Define geolocation requirements for joining the waitlist |  |
 
 # Waitlist (Pooling System)
 
@@ -55,8 +57,8 @@
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | Maintain the list of all interested Entrants | `Entrant` |
-| Track the status of Entrants (pending, invited, accepted, declined, cancelled) | `Entrant` |
-| Provide the total count of waitlisted Entrants | None |
+| Track the status of Entrants (pending, invited, accepted, declined, cancelled) |  |
+| Provide the total count of waitlisted Entrants |  |
 
 # Lottery Engine
 
@@ -73,10 +75,10 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Clear all personal data when a deletion is triggered | None |
-| Store contact info (name, email, phone) | None |
-| Store device ID for passwordless authentication | None |
-| Maintain a history of events registered for and their outcomes | `Waitlist`, `Event` |
+| Clear all personal data when a deletion is triggered | `Waitlist` |
+| Store contact info (name, email, phone) | `Event` |
+| Store device ID for passwordless authentication |  |
+| Maintain a history of events registered for and their outcomes |  |
 
 # Notification System
 
@@ -84,9 +86,10 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Dispatch "Lottery Won" and "Lottery Lost" messages | `Entrant`, `LotteryEngine` |
-| Deliver organizer broadcasts to waitlisted/selected entrants | `Organizer`, `Entrant` |
+| Dispatch "Lottery Won" and "Lottery Lost" messages | `Entrant` |
+| Deliver organizer broadcasts to waitlisted/selected entrants | `Organizer` |
 | Maintain logs of sent messages for administrative auditing | `Administrator` |
+|  | `LotteryEngine` |
 
 # QR Code Service
 
@@ -95,7 +98,7 @@
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | Generate unique QR codes linking to specific event pages | `Event` |
-| Decode scanned codes to fetch associated event data | `Entrant`, `Event` |
+| Decode scanned codes to fetch associated event data | `Entrant` |
 
 # GeoLocation Service
 
@@ -113,9 +116,10 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Delete an Entrant's profile and all associated personal data completely | `Profile`, `Entrant` |
-| Remove Organizer profiles that violate app policy (Admin action) | `Organizer`, `Administrator` |
+| Delete an Entrant's profile and all associated personal data completely | `Entrant` |
+| Remove Organizer profiles that violate app policy (Admin action) | `Organizer` |
 | Save, update, and fetch user profiles | `Profile` |
+|  | `Administrator` |
 
 # Event Repository
 
@@ -123,8 +127,8 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Remove/Delete an event from the system entirely (Admin action) | `Event`, `Administrator` |
-| Save new events and fetch lists of discoverable events | `Event` |
+| Remove/Delete an event from the system entirely (Admin action) | `Event` |
+| Save new events and fetch lists of discoverable events | `Administrator` |
 
 # Image Storage Service
 
@@ -132,5 +136,6 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Remove/Delete inappropriate event poster images (Admin action) | `Event`, `Administrator` |
-| Store and retrieve uploaded event posters | `Event`, `Organizer` |
+| Remove/Delete inappropriate event poster images (Admin action) | `Event` |
+| Store and retrieve uploaded event posters | `Organizer` |
+|  | `Administrator` |
