@@ -5,8 +5,8 @@
 | Responsibilities | Collaborators |
 | :--- | :--- |
 | Request deletion of own profile and personal data | `ProfileRepository` |
-| Scan QR codes to view specific event details | `QRCodeService`, `Event` |
-| Join or leave an event's waitlist | `Waitlist`, `Event` |
+| Scan QR codes to view specific event details | `QRCodeService` |
+| Join or leave an event's waitlist | `Event` |
 | Accept or decline an invitation to register for an event | `Waitlist` |
 | Manage personal information and device identification | `Profile` |
 | Filter and view discoverable events | `EventRepository` |
@@ -18,13 +18,13 @@
 
 | Responsibilities | Collaborators |
 | :--- | :--- |
-| Create, update, and publish events | `Event`, `QRCodeService` |
-| Set registration periods and waitlist capacity limits | `Event`, `Waitlist` |
-| Trigger the sampling/lottery process | `LotteryEngine`, `Waitlist` |
-| Draw replacement entrants if a selected invitee declines | `LotteryEngine`, `Waitlist` |
-| View waitlist maps and manage geolocation rules | `GeoLocationService` |
-| Cancel entrants and export final enrollment lists | `Waitlist` |
-| Send manual notifications to entrants | `NotificationSystem` |
+| Create, update, and publish events | `QRCodeService` |
+| Set registration periods and waitlist capacity limits | `Event` |
+| Trigger the sampling/lottery process | `LotteryEngine` |
+| Draw replacement entrants if a selected invitee declines | `GeoLocationService` |
+| View waitlist maps and manage geolocation rules | `Waitlist` |
+| Cancel entrants and export final enrollment lists | `NotificationSystem` |
+| Send manual notifications to entrants |  |
 
 # Administrator
 
