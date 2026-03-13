@@ -208,3 +208,14 @@ Discord server 🦭
 * Nelia - events, test database class, main page functionality
 * Lyra - fix storyboard, get UI activities ready for testing
 * Lucas - implementing notifications, testing
+
+
+
+## Online Work Session (Mar. 11)
+* Any class with an O in front is for organizer
+* Create a separate repository for emails/notifications when a user opens/refreshes their inbox it will scan the repository and add an email update about their status if it's changed
+
+
+
+## Online Work Session (Mar. 12)
+* Just worked on Project Part 3 deliverables
