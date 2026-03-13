@@ -5,11 +5,11 @@
 
 ## Joining an Event
 
-<img width="725" height="441" alt="CMPUT 301-walrus Events Storyboard (5)" src="https://github.com/user-attachments/assets/022b0e24-b8c9-40d1-8ba3-0d8f5ec63d7c" />
+<img width="690" height="400" alt="join event new" src="https://github.com/user-attachments/assets/89a79601-542f-4b65-b147-7f456703d8b7" />
 
 ## Confirming Invitation to an Event When Selected
 
-<img width="1035" height="600" alt="join event new" src="https://github.com/user-attachments/assets/89a79601-542f-4b65-b147-7f456703d8b7" />
+<img width="686" height="283" alt="confirm invite new" src="https://github.com/user-attachments/assets/bf31d4f9-59a5-4644-a081-baadac2cdc35" />
 
 # Organizer
 
