@@ -19,8 +19,6 @@
 
 ## Creating an Event
 <img width="709" height="339" alt="CMPUT 301-walrus Events Storyboard (3)" src="https://github.com/user-attachments/assets/98e5d7a8-5685-49f3-b9b0-4131c8f026db" />
-<img width="1035" height="600" alt="join event new" src="https://github.com/user-attachments/assets/0ec9c43e-edcf-4c3e-a405-cbdd6cd045fe" />
-<img width="1035" height="600" alt="join event new" src="https://github.com/user-attachments/assets/0ec9c43e-edcf-4c3e-a405-cbdd6cd045fe" />
 
 ## Random Lottery Selection
 <img width="718" height="908" alt="CMPUT 301-walrus Events Storyboard (2)" src="https://github.com/user-attachments/assets/ee19220a-104e-469d-b58c-675838d9228a" />
