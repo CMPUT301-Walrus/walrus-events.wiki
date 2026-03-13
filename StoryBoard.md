@@ -8,8 +8,8 @@
 <img width="725" height="441" alt="CMPUT 301-walrus Events Storyboard (5)" src="https://github.com/user-attachments/assets/022b0e24-b8c9-40d1-8ba3-0d8f5ec63d7c" />
 
 ## Confirming Invitation to an Event When Selected
-<img width="805" height="375" alt="CMPUT 301-walrus Events Storyboard (7)" src="https://github.com/user-attachments/assets/3e3d77e7-ac8f-49c3-91b8-d9eff1938338" />
 
+<img width="1035" height="600" alt="join event new" src="https://github.com/user-attachments/assets/89a79601-542f-4b65-b147-7f456703d8b7" />
 
 # Organizer
 
@@ -18,6 +18,8 @@
 
 ## Creating an Event
 <img width="709" height="339" alt="CMPUT 301-walrus Events Storyboard (3)" src="https://github.com/user-attachments/assets/98e5d7a8-5685-49f3-b9b0-4131c8f026db" />
+<img width="1035" height="600" alt="join event new" src="https://github.com/user-attachments/assets/0ec9c43e-edcf-4c3e-a405-cbdd6cd045fe" />
+<img width="1035" height="600" alt="join event new" src="https://github.com/user-attachments/assets/0ec9c43e-edcf-4c3e-a405-cbdd6cd045fe" />
 
 ## Random Lottery Selection
 <img width="718" height="908" alt="CMPUT 301-walrus Events Storyboard (2)" src="https://github.com/user-attachments/assets/ee19220a-104e-469d-b58c-675838d9228a" />
