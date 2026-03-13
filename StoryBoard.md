@@ -25,8 +25,13 @@
 
 # Admin
 ## Overview
-<img width="845" height="2271" alt="CMPUT 301-walrus Events Storyboard (8)" src="https://github.com/user-attachments/assets/d6d960b3-df28-4186-992c-495f8eee32bc" />
+<img width="845" height="2271" alt="CMPUT 301-walrus Events Storyboard" src="https://github.com/user-attachments/assets/c4d32e2e-0415-4f5f-a705-eda4f2866ceb" />
+
 
 ## View all Images & Delete an Image
 <img width="709" height="399" alt="walrus Events Storyboard - Admin Deleting Image" src="https://github.com/user-attachments/assets/b466f428-bc36-49f3-b9d2-17f4f57f6d77" />
+
+## Remove Organizer
+<img width="709" height="650" alt="walrus Events Storyboard - Remove Organizer" src="https://github.com/user-attachments/assets/1e2231df-bc73-43d6-a7df-1e70232cc247" />
+
 
