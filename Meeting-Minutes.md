@@ -140,7 +140,7 @@ Discord server 🦭
     * chore = created documentation or reorganized files
     * test = created tests
 
-### Sprint Planning - Week 08
+### Sprint Planning
 * Om - flush out functionality of (part of) DB class
 * Melvin - wait list functionality
 * Lyra - XML files 
@@ -192,7 +192,7 @@ Discord server 🦭
 * Set up a discord channel to notify people of PRs 
 
 
-### Sprint Meeting
+### Sprint Planning
 **Done**
 * Melvin - got entrant working for the most part, implemented wait list
 * Om - implemented imageRepo & APIManager, set up Firebase (Gmail account), QR generator
