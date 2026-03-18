@@ -219,3 +219,83 @@ Discord server 🦭
 
 ## Online Work Session (Mar. 12)
 * Just worked on Project Part 3 deliverables
+
+
+
+## In-Person Meeting (Mar. 17)
+* Work on consistency
+    + Normal naming conventions (Camel- vs Snake-case and all caps for some variables)
+    + Try standardizing back buttons (format the same across files)
+    + Number different pages (e.g.: admin-01, admin-02), might help with referencing
+* Add a collection for each event to hold comments
+* Comments for the WOW factor is a different concept than the updated US
+    + US is single comments, no replying to comments (i think)
+* For filtering, filter using the description for keywords
+* Prefer element (button) id over referencing it through text
+* Utilize the fact that we don't have different profiles for each device, keep it that way
+    + One device can't have more than 1 profile (uses device ID)
+    + Conditionally render UI for different roles
+    + Make it so that if a user tries to swap over to organizer there is a application or something that enables them to 
+* WOW factor:
+    + **Easy** Comments one will be easy, make it a tree like structure
+    + Carousal should be easy too
+    + *Confirm whether we need to all WOW factors*
+* **Presentation on April 7**
+    + Make sure everyone says something
+    + No need for slides, just need to demo the app in real time
+    + Address the audience & speak clearly
+    + App shouldn't crash in the demo
+    * Stay under the allotted time
+    * Don't take too long for the setup 
+    * 1 min for setup, 5 min for demo, 1 min for questions
+    * Sell the app, make it look attractive during the presentation
+    * Preload data: have events and stuff we want to use during the demo made beforehand
+* For QR codes we should be able to scan within the app, avoid deep links
+    + Follow article provided
+* Add a nav-bar with profile, qrcode/scanning, event -> my events, homepage, searching (if there is no search bar at the top), a way to see what events youre involved in, events you're organizing
+* Maybe add functionality to the walrus icon on main screen
+* Add date validation (shouldn't be able to set dates in the past)
+* Remove generate new QR code button
+* Event super class, have two children (private & public) or have different databases or have a field that differentiates the event type
+* Maybe don't need a separate wait list collect, make it an array instead IF it's useful
+* Add a no image icon for if the poster is not wanted
+    + Have the poster as the thumbnail for simplicity
+    + Make it user can select a portion of the poster they want to set as the thumbnail
+    + Don't need description on poster, can have it as just an image
+* Admin should be straight forward, mostly just querying the events and managing them
+* Wait list have one activity with one function that filters to the filter set (four status options at the top)
+* Use Firebase's querying (probably more optimized) rather than using in app querying
+    + Use getByStatus function we made
+* Settings - make a toggle for Geolocation
+* Invite co-organizers to events
+* Use the profile to track an event, don't need the event tracking the owner (don't really need "ownerId")
+    * Create a field with an array list that holds all events that are owned by that organizer
+    + Would avoid having to iterate through *all* events to find which events the organizer owns
+* **Focus on entrant and organizer, admin will be easier, save the maps and image for last (takes longer)**
+* Ideally have a working project a week before the presentation date
+* Maybe have a work marathon
+* Process efficiency over space efficiency
+    + Better to make data easier to access than to save on the amount of data stored
+* Notifs
+    + bell icon option:
+    + have a collections of notifications that connected to the user id
+    + button at the top right 
+
+
+### Sprint Planning
+**Done**
+* Adrian - waiting list view, accepting invites, connecting lottery to organizer system, edit event details 
+* Lucas - lottery system, join and organizer side of lottery, navigation from organizer/user to event details
+* Lyra - XML files, UI for most of the activities
+* Melvin - profile and wait list repos, entrant class, event history
+* Neila - main screen, activities for some pages
+* Om - Integrated QR and posters into app, added functionality on miscellaneous buttons, notification set up
+* **Note:** functionality tests were done by individuals developing the specific feature, UI tests will be done later
+
+**Working on**
+* Adrian - split up waiting list for organizer (accept, cancel, decline), comments
+* Lucas - update backlogs with new user stories, better feedback for lottery results
+* Lyra - fixing phone screen size adjustment, keep working on XML files (buttons, nav-bar, etc.)
+* Melvin - setting functionality, login pop-up, possibly refactor event history to run smoother
+* Neila - filtering for events (new US)
+* Om - fixing up notifications, fix QR code and poster
