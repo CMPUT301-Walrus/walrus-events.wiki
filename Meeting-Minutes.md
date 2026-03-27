@@ -326,18 +326,18 @@ Discord server 🦭
 
 ### Sprint Planning
 **Done**
-Adrian - make event list show who's been accepted/declined/rejected
-Lucas - N/A
-Lyra - working on converting linear layout to constrained layout
-Melvin - worked on setting functionality, login pop-up, possibly refactor event history to run smoother
-Neila - N/A
-Om - Working on QR code remake, fixed minor bugs
+Adrian - make event list show who's been accepted/declined/rejected  
+Lucas - N/A  
+Lyra - working on converting linear layout to constrained layout  
+Melvin - worked on setting functionality, login pop-up, possibly refactor event history to run smoother  
+Neila - N/A  
+Om - Working on QR code remake, fixed minor bugs  
 
 **Working on**
-Adrian - work on comments (thread comments)
-Lucas - N/A
-Lyra - Finish converting linear to constrained, polish UI
-Melvin - continuing previous tasks
-Neila - N/A
-Om - Complete QR code/poster implementation, integrate proper notifications
+Adrian - work on comments (thread comments)  
+Lucas - N/A  
+Lyra - Finish converting linear to constrained, polish UI  
+Melvin - continuing previous tasks  
+Neila - N/A  
+Om - Complete QR code/poster implementation, integrate proper notifications  
 
