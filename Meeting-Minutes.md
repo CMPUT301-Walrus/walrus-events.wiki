@@ -299,3 +299,45 @@ Discord server 🦭
 * Melvin - setting functionality, login pop-up, possibly refactor event history to run smoother
 * Neila - filtering for events (new US)
 * Om - fixing up notifications, fix QR code and poster
+
+
+
+## In-Person Meeting (Mar. 24)
+* Will get a good amount of progress on Thursday
+* **Proposed deadline: April 4th**
+* Set up another meeting/grind session
+* No more changes/additions to the project will happen
+* WOW factors (changes coming)
+    + Comments: adding like functionality (probably the easiest)
+    + Carousal: general UI function
+* Geolocation
+    + Use Google maps API
+    + Android GMS location package
+    + Change Manifest to allow location permissions
+    + Fuse location provider client -> .gitcurrent (should give give the location)
+    + Returns longitude and latitude, use that for filtering (in a certain radius)
+    * Places API 
+    + Gives locations that match the first 4 characters that match the name
+* Polish UI
+* Make sure there are required tests
+* Implement co-organizers, try not to use for-loops for scanning
+* Have JDocs for everything that is required 
+
+
+### Sprint Planning
+**Done**
+Adrian - make event list show who's been accepted/declined/rejected
+Lucas - N/A
+Lyra - working on converting linear layout to constrained layout
+Melvin - worked on setting functionality, login pop-up, possibly refactor event history to run smoother
+Neila - N/A
+Om - Working on QR code remake, fixed minor bugs
+
+**Working on**
+Adrian - work on comments (thread comments)
+Lucas - N/A
+Lyra - Finish converting linear to constrained, polish UI
+Melvin - continuing previous tasks
+Neila - N/A
+Om - Complete QR code/poster implementation, integrate proper notifications
+
