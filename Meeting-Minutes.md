@@ -340,5 +340,76 @@ Discord server 🦭
 * Melvin - continuing previous tasks
 * Neila - N/A
 * Om - Complete QR code/poster implementation, integrate proper notifications
- 
 
+
+
+## In-Person Meeting (Mar. 31)
+* Everyone makes their own utility/unit tests
+* Create a separate databases for public and private events
+* Create a separate db for notifications, each instance should store entrantId, 
+* Inbox button will be on the bottom bar
+* Put a random event button in the middle of the home screen
+* Prioritize UML, comments, code, leave testing for last if need be
+* Presentation:
+    + Don't go over time, time it ourselves (will lose marks for going over)
+    + Prof/TA/student will ask at least one question
+    + Have a pre-defined order of things we want to show
+    + *Try to sell the app*
+    + Rehearse beforehand
+    + Have emulator and everything going beforehand, make it easy to set up
+    + Have one laptop running two emulators
+        + One entrant account
+        + One Admin/Organizer 
+    + Show only thing's we know will work regardless
+* Make sure to update story boards
+    + use screen shots and arrows for quick updates
+* Make sure to have a full UML
+    + Prioritize having all classes on the diagram over accuracy
+* Event has a comment document, each document will hold all comments, organize/attribute for each comment (like notifications?)
+    + Add icons for buttons on comments (instead of word buttons)
+* Have each profile hold a collection of notifs, when organizer sends notifs just dump them into the correct collection
+    + Query for notifications for given device id, load collection for notifs for that profile
+* Maps/Geolocation:
+    + Create event -> toggle geolocation -> if on, add extra field to store locations
+        * When a user joins event, check toggle, if true, push location of entrant to field
+        * Render map icon conditionally if event has geolocation on, iterate through field for all entrants and mark them on the event
+    + *Conditional*:Remove conditional check if maps must be implemented for all events regardless of geolocation being active or not
+    + Make a map and track entrants regardless of toggle settings, restrict if geolocation is toggled on
+    + GMS Android, getLocation, deconstruct return value, add marker function
+    + API in local.properties (**MAKE SURE TO PUT IT IN GITIGNORE**)
+    + *OPTIONAL*: allow a setting for set radius for location -> restrict entrant sign up if they are in the radius
+* Have a complete code base by the end of Friday
+* Clear database after we're done, test and demo on a fresh db
+* Every file needs an intro comment
+* Add a couple more tests for new components
+* **Make sure to have cascade deletion (if a parent is deleted then all children should be removed)**
+* Have posters (and optionally profile pictures)
+* New Discord channel for UI bugs/fixes
+* If admin removes an entrant/organizer profile then the other profile shouldn't be removed
+    + If an organizer is removed, their events should be removed
+* If an entrant deleted their profile, remove device ID, instances of their profile in events (everything related to that entrant)
+    + Keep organizer/admin profile for that device ID
+* **Remove login functionality, don't have passwords for users**
+* **Profile pictures aren't required**, use name/initials instead
+* One device id for one account
+* Browse profiles/other things:
+    + Load all profiles, render available info for profile, renders buttons for each functionality that is permitted under the profile type (user, organizer, admin)
+    + Use flags to check permissions
+
+
+### Sprint Planning
+**Done**
+* Adrian - comments functionality
+* Lucas - assisted on other features for team members
+* Lyra - ensuring XML files are there and have the features set up, adapting walrus icon
+* Melvin - settings for events, login
+* Neila - worked on filter for events, keywords, search bar feature
+* Om - QR code scanner, worked on notifications, started geolocation
+
+**Working on**
+* Adrian - (most) organizer backlogs, improve on comments, private/public events, CSV exporting
+* Lucas -  UML diagram for all classes for the app
+* Lyra - re-work backlogs to be more readable, switching back buttons to icons, general UI polish
+* Melvin - leaving wait list if entrant is not selected placeholder info for profiles and have proper info, integrate profiles into system, flush out main activity functionality
+* Neila - admin, (maybe) UI tests, poster images customization
+* Om -  geolocation, maps, notifications
