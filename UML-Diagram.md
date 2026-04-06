@@ -1,5 +1,5 @@
 ## Diagram as of 
-[UML Diagram.pdf](https://github.com/user-attachments/files/26505057/UML.Diagram.pdf)
+[UML Diagram.pdf](https://github.com/user-attachments/files/26505057/UML.Diagram.pdf)\
 [UML Navigation.pdf](https://github.com/user-attachments/files/26505058/UML.Navigation.pdf)
 
 ## Legacy Diagrams
