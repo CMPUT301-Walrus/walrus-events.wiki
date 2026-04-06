@@ -15,7 +15,7 @@
 
 ## Overview
 <img width="804" height="2418" alt="CMPUT 301-walrus Events Storyboard (1)" src="https://github.com/user-attachments/assets/36b0a943-a2f1-4c67-bc46-825b89ecb763" />
-<img width="804" height="2418" alt="organizerstoryboard" src="https://github.com/user-attachments/assets/443e6904-4bf5-4d90-a010-debc17f3c891" />
+<img width="804" height="1477" alt="organizerstoryboard" src="https://github.com/user-attachments/assets/443e6904-4bf5-4d90-a010-debc17f3c891" />
 
 
 ## Creating an Event
