@@ -4,3 +4,7 @@
 ## Work in Progress
 <img width="1862" height="549" alt="Screenshot 2026-03-13 165603" src="https://github.com/user-attachments/assets/50a151ee-d2a5-43a1-be8b-9fb0c3ee1ba2" />
 <img width="11984" height="6928" alt="Project UML" src="https://github.com/user-attachments/assets/baea88ca-a460-4f4c-bd77-21235067c8c4" />
+
+## Diagram as of 04/04/2026
+[UML Diagram.pdf](https://github.com/user-attachments/files/26505057/UML.Diagram.pdf)
+[UML Navigation.pdf](https://github.com/user-attachments/files/26505058/UML.Navigation.pdf)
